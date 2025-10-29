@@ -1,0 +1,5 @@
+{
+  "name": "EduLink Shortener",
+  "description": "A link shortener and QR code generator designed for educational content. Organize links by class, subject, and chapter, and easily update them without changing the short link.",
+  "requestFramePermissions": []
+}
